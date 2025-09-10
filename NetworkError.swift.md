@@ -43,7 +43,7 @@
 
 <pre><code>/// 네트워크 에러를 정의한 객체입니다.
 enum NetworkError: Error {
-    case networkError(_ error: Error) // 일반 네트워크 오류
+    case networkError(_ error: URLError) // 일반 네트워크 오류
     case taskCancelled // 작업 취소
     case invalidURL // 잘못된 URL
     case invalidResponse // 유효하지 않은 응답
